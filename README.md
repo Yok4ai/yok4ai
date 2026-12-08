@@ -1,11 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/yok4ai-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/yok4ai-light.svg">
-  <img src="assets/yok4ai-dark.svg" alt="yok4ai" height="52">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contrib-light.svg">
+  <img src="assets/contrib-dark.svg" alt="yok4ai. The last 52 weeks of my GitHub contributions drawn as a wireframe terrain." width="100%">
 </picture>
 
-Computer vision and generative models.
-
-- [dxhrfix](https://github.com/Yok4ai/dxhrfix): stutter fix for Deus Ex: Human Revolution, patched in memory from one DLL
-- [warren](https://github.com/Yok4ai/warren): terminal IDE in Rust
-- [SwinSSM](https://github.com/Yok4ai/SwinSSM): Swin Transformer and Mamba hybrids for 3D brain tumor segmentation
+<a href="https://getpaperless.ai"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/caption-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/caption-light.svg">
+  <img src="assets/caption-dark.svg" alt="building legal ai agents at getpaperless.ai" height="20">
+</picture></a>
