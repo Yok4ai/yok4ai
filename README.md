@@ -1,32 +1,11 @@
-<div align="center">
-
-<br>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/contrib-light.svg">
-  <img src="assets/contrib-dark.svg" alt="My last 52 weeks of GitHub contributions rendered as an animated synthwave wireframe terrain" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/yok4ai-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/yok4ai-light.svg">
+  <img src="assets/yok4ai-dark.svg" alt="yok4ai" height="52">
 </picture>
 
-<br>
+Computer vision and generative models.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-dark.svg" alt="generative ai • computer vision" width="100%">
-</picture>
-
-<a href="https://imrozeshan.vercel.app"><img src="assets/badge-portfolio.svg" alt="portfolio" height="26"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/imroz-eshan/"><img src="assets/badge-linkedin.svg" alt="linkedin" height="26"></a>
-
-<br>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-dark.svg" alt="Tech stack — languages: python, typescript, rust, bash · frontend: next.js, tailwind, three.js · backend/infra: node.js, fastapi, aws sqs, s3, docker, vercel, railway · ai/ml: pytorch, langchain, langraph, hugging face, ultralytics · databases: postgresql, supabase, mongodb · mobile: flutter · daily: linux, git, tmux" width="100%">
-</picture>
-
-<br>
-
-</div>
+- [dxhrfix](https://github.com/Yok4ai/dxhrfix): stutter fix for Deus Ex: Human Revolution, patched in memory from one DLL
+- [warren](https://github.com/Yok4ai/warren): terminal IDE in Rust
+- [SwinSSM](https://github.com/Yok4ai/SwinSSM): Swin Transformer and Mamba hybrids for 3D brain tumor segmentation
