@@ -1,5 +1,5 @@
 // Generates the README art: a wireframe terrain built from the last 52 weeks
-// of GitHub contributions, plus a one line caption. Pure SVG/CSS animation.
+// of GitHub contributions. Pure SVG/CSS animation.
 // Text is drawn from glyph outlines in glyphs.json (Geist Mono and Geist Pixel
 // Line, SIL OFL) because fonts cannot be loaded inside a README image.
 //
@@ -227,22 +227,6 @@ function render(palette) {
 </svg>`;
 }
 
-// --- caption ----------------------------------------------------------
-
-const CAPTION = ["building legal ai agents at ", "getpaperless.ai"];
-
-function renderCaption(p) {
-  const size = 13;
-  const [lead, site] = CAPTION;
-  const leadW = textWidth(lead, "mono", size);
-  const w = Math.ceil(leadW + textWidth(site, "mono", size)) + 2;
-  const h = 20;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${lead}${site}">
-${text(lead, { font: "mono", size, x: 1, y: 14, fill: p.text })}
-${text(site, { font: "mono", size, x: 1 + leadW, y: 14, fill: p.heading })}
-</svg>`;
-}
-
 // --- palettes ---------------------------------------------------------
 
 const dark = {
@@ -296,6 +280,5 @@ const light = {
 mkdirSync("assets", { recursive: true });
 for (const [mode, p] of [["dark", dark], ["light", light]]) {
   writeFileSync(`assets/contrib-${mode}.svg`, render(p));
-  writeFileSync(`assets/caption-${mode}.svg`, renderCaption(p));
 }
 console.log(`rendered ${fmt(total)} contributions across ${weeks.length} weeks (peak week: ${maxWeek})`);
